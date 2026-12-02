@@ -9,3 +9,7 @@ Install on an Android TV or phone:
 Files: `Music-TV.apk` (Android TV, 32-bit ARM), `Music-phone.apk` (phone, arm64), `SHA256SUMS.txt`.
 
 Direct link: https://github.com/nation633/music-tv-releases/releases/latest/download/Music-TV.apk
+
+## Source
+
+This app is a modified version of BitChord and is licensed under the GNU GPL v3. The corresponding source is public at https://github.com/nation633/music-tv
